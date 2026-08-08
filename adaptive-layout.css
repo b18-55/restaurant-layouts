@@ -1,0 +1,40 @@
+/* =============================================
+   ADAPTIVE LAYOUT — La Bella Cucina
+   Three fixed layouts for small, medium, large.
+   Media queries switch between them.
+   ============================================= */
+ 
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f9f5f0; }
+ 
+/* SMALL: Mobile (below 768px) */
+header { width: 320px; margin: 0 auto; background: #8B1A1A; color: #fff; padding: 15px 20px; }
+nav { width: 320px; margin: 0 auto; background: #5C1111; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; }
+nav ul li a { color: #fff; text-decoration: none; padding: 10px 12px; display: block; }
+.main-container { width: 320px; margin: 15px auto; display: block; }
+.menu-section, .specials-section {
+    width: 320px; margin-bottom: 15px; padding: 15px;
+    background: #fff; border: 1px solid #ddd;
+}
+footer { width: 320px; margin: 0 auto; background: #333; color: #fff;
+         padding: 15px; text-align: center; }
+ 
+/* MEDIUM: Tablet (768px to 1023px) */
+@media screen and (min-width: 768px) {
+    header, nav, footer { width: 768px; }
+    header { padding: 18px 30px; }
+    .main-container { width: 768px; display: flex; gap: 20px; }
+    .menu-section    { width: 490px; padding: 20px; }
+    .specials-section{ width: 238px; padding: 20px; border: 2px solid #8B1A1A; }
+}
+ 
+/* LARGE: Desktop (1024px and above) */
+@media screen and (min-width: 1024px) {
+    header, nav, footer { width: 1200px; }
+    header { padding: 20px 40px; }
+    .main-container { width: 1200px; gap: 30px; }
+    .menu-section    { width: 780px; padding: 30px; }
+    .specials-section{ width: 360px; padding: 25px; }
+    footer { padding: 20px 40px; }
+}

@@ -1,0 +1,23 @@
+/* =============================================
+   FLUID LAYOUT — La Bella Cucina
+   All widths in percentages.
+   Scales proportionally on any screen.
+   ============================================= */
+ 
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f9f5f0; width: 100%; }
+ 
+header { width: 100%; background: #8B1A1A; color: #fff;
+         padding: 1.5% 3%; display: flex;
+         justify-content: space-between; align-items: center; }
+ 
+nav { width: 100%; background: #5C1111; padding: 0 3%; }
+nav ul { list-style: none; display: flex; }
+nav ul li a { display: block; color: #fff; text-decoration: none; padding: 1% 1.5%; }
+ 
+.main-container { width: 94%; margin: 2% auto; display: flex; gap: 2%; }
+.menu-section    { width: 65%; background: #fff; padding: 2.5%; border: 1px solid #ddd; }
+.specials-section{ width: 33%; background: #fff8f0; padding: 2%;
+                   border: 2px solid #8B1A1A; }
+ 
+footer { width: 100%; background: #333; color: #fff; padding: 1.5% 3%; text-align: center; }

@@ -1,0 +1,32 @@
+/* =============================================
+   FIXED LAYOUT — La Bella Cucina
+   All dimensions set in pixels.
+   Designed for a 1200px desktop screen.
+   ============================================= */
+ 
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f9f5f0; color: #333; }
+ 
+header {
+    width: 1200px;
+    margin: 0 auto;
+    background: #8B1A1A;
+    color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+nav { width: 1200px; margin: 0 auto; background: #5C1111; padding: 0 40px; }
+nav ul { list-style: none; display: flex; }
+nav ul li a { display: block; color: #fff; text-decoration: none; padding: 14px 20px; }
+nav ul li a:hover { background: #8B1A1A; }
+ 
+.main-container { width: 1200px; margin: 30px auto; display: flex; gap: 30px; }
+.menu-section    { width: 780px; background: #fff; padding: 30px; border: 1px solid #ddd; }
+.specials-section{ width: 360px; background: #fff8f0; padding: 25px;
+                   border: 2px solid #8B1A1A; }
+ 
+footer { width: 1200px; margin: 0 auto 30px; background: #333;
+         color: #fff; padding: 20px 40px; text-align: center; }
